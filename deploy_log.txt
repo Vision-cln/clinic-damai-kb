@@ -13007,3 +13007,56 @@
 18/12/2026 13:00:35 - Upload complete: 18/18 files
 18/12/2026 13:00:35 - ? Deployed to Server successfully
 18/12/2026 13:00:35 - Step 4: Uploading log file...
+18/12/2026 13:00:39 - ? Log file uploaded to Server
+18/12/2026 13:00:39 - === PROCESS COMPLETED SUCCESSFULLY ===
+18/12/2026 17:30:01 - === AUTO DASHBOARD GENERATION STARTED ===
+18/12/2026 17:30:01 - Timestamp: 18/12/2026 17:30:01
+18/12/2026 17:30:01 - Step 1: Generating last 7 days of dashboards...
+18/12/2026 17:30:01 - Regenerating last 7 days of dashboards...
+18/12/2026 17:30:01 - No patient activity records found for date: 12/12/2026
+18/12/2026 17:30:01 - Generated: dashboard_20261212.html
+18/12/2026 17:30:02 - Generated: dashboard_20261213.html
+18/12/2026 17:30:03 - Generated: dashboard_20261214.html
+18/12/2026 17:30:03 - Generated: dashboard_20261215.html
+18/12/2026 17:30:03 - Generated: dashboard_20261216.html
+18/12/2026 17:30:04 - Generated: dashboard_20261217.html
+18/12/2026 17:30:04 - Generated: dashboard_20261218.html
+18/12/2026 17:30:04 - ? Regenerated 7 days of dashboards
+18/12/2026 17:30:04 - ? Dashboards generated successfully (includes yesterday for data updates)
+18/12/2026 17:30:04 - Step 1b: Regenerating main.html with date list...
+18/12/2026 17:30:04 - GenerateMainIndex: Searching for dashboard files 
+18/12/2026 17:30:04 - GenerateMainIndex: Found 15 files
+18/12/2026 17:30:04 - Generated main.html with 15 dates
+18/12/2026 17:30:04 - ? main.html regenerated with latest dates (DESCENDING order)
+18/12/2026 17:30:04 - Step 1c: Generating login page as index.html...
+18/12/2026 17:30:04 - Generated index.html (login page)
+18/12/2026 17:30:04 - ? Login page generated as index.html
+18/12/2026 17:30:04 - Step 1d: Exporting users to JSON...
+18/12/2026 17:30:04 - Exported 2 users to users.json
+18/12/2026 17:30:04 - Generated users.json
+18/12/2026 17:30:05 - ? users.json exported
+18/12/2026 17:30:05 - Step 2: Cleaning up old dashboard files...
+18/12/2026 17:30:05 - ? Cleaned up 0 old files
+18/12/2026 17:30:05 - Step 3: Deploying to Server...
+18/12/2026 17:30:05 - Found 17 files to upload
+18/12/2026 17:30:06 - Uploaded: dashboard_20261204.html
+18/12/2026 17:30:08 - Uploaded: dashboard_20261205.html
+18/12/2026 17:30:10 - Uploaded: dashboard_20261206.html
+18/12/2026 17:30:12 - Uploaded: dashboard_20261207.html
+18/12/2026 17:30:14 - Uploaded: dashboard_20261208.html
+18/12/2026 17:30:15 - Uploaded: dashboard_20261209.html
+18/12/2026 17:30:17 - Uploaded: dashboard_20261210.html
+18/12/2026 17:30:19 - Uploaded: dashboard_20261211.html
+18/12/2026 17:30:20 - Uploaded: dashboard_20261212.html
+18/12/2026 17:30:22 - Uploaded: dashboard_20261213.html
+18/12/2026 17:30:25 - Uploaded: dashboard_20261214.html
+18/12/2026 17:30:27 - Uploaded: dashboard_20261215.html
+18/12/2026 17:30:29 - Uploaded: dashboard_20261216.html
+18/12/2026 17:30:31 - Uploaded: dashboard_20261217.html
+18/12/2026 17:30:32 - Uploaded: dashboard_20261218.html
+18/12/2026 17:30:34 - Uploaded: index.html
+18/12/2026 17:30:35 - Uploaded: main.html
+18/12/2026 17:30:37 - Uploaded: users.json
+18/12/2026 17:30:37 - Upload complete: 18/18 files
+18/12/2026 17:30:37 - ? Deployed to Server successfully
+18/12/2026 17:30:37 - Step 4: Uploading log file...
