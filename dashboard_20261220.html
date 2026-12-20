@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Poliklinik Damai Bertam - Clinic Dashboard</title>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<style>
+* { box-sizing: border-box; }
+body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 0; background: #f8f9fa; color: #333; }
+.header { background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%); color: white; padding: 0; text-align: center; }
+.header-top { display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background: rgba(0,0,0,0.1); font-size: 13px; }
+.back-link { color: rgba(255,255,255,0.9); text-decoration: none; padding: 6px 12px; border: 1px solid rgba(255,255,255,0.3); border-radius: 4px; transition: all 0.2s; }
+.back-link:hover { background: rgba(255,255,255,0.15); border-color: rgba(255,255,255,0.5); }
+.gen-info { color: rgba(255,255,255,0.8); font-size: 12px; }
+.header h1 { margin: 20px 0 5px 0; font-size: 28px; font-weight: 600; }
+.date-display { font-size: 18px; margin: 5px 0 20px 0; opacity: 0.9; font-weight: 300; }
+.content { max-width: 1200px; margin: 30px auto; padding: 0 20px; }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-bottom: 30px; }
+.stat-card { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); text-align: center; border: 1px solid #e9ecef; transition: transform 0.2s, box-shadow 0.2s; }
+.stat-card:hover { transform: translateY(-3px); box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+.stat-value { font-size: 38px; font-weight: 700; color: #2196F3; margin-bottom: 8px; }
+.stat-label { color: #6c757d; font-size: 14px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.5px; }
+.revenue-card { padding:16px 20px; }
+.revenue-card h3 { margin:0 0 6px 0; font-size:16px; font-weight:600; }
+.revenue-breakdown { margin-top:0; padding-top:6px; border-top:1px solid #e9ecef; text-align:left; width:100%; }
+.revenue-row { display:flex; justify-content:space-between; align-items:center; width:100%; margin:4px 0; }
+.revenue-name { font-weight:600; color:#555; }
+.revenue-amount { font-weight:bold; color:#2196F3; }
+.data-table { width: 100%; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); border: 1px solid #e9ecef; }
+.data-table th { background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%); color: white; padding: 14px 16px; text-align: left; font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; }
+.data-table td { padding: 14px 16px; border-bottom: 1px solid #e9ecef; font-size: 14px; }
+.data-table tr:hover { background: #f8f9fa; }
+.data-table tr:last-child td { border-bottom: none; }
+.footer { background: #fff; color: #6c757d; text-align: center; padding: 20px; margin-top: 40px; border-top: 1px solid #e9ecef; font-size: 13px; }
+.footer a { color: #2196F3; text-decoration: none; }
+.footer a:hover { text-decoration: underline; }
+@media (max-width: 768px) { .header-top { flex-direction: column; gap: 10px; } .stats-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<script>
+var _a=sessionStorage.getItem('auth');if(_a==null||_a==''){window.location.href='index.html';}
+</script>
+<div class='header'>
+  <div class='header-top'>
+    <a href='main.html' class='back-link'>&lt; Back to Main</a>
+    <span class='gen-info'>         Last Generated: 20/12/2026 12:30:04</span>
+    <span style='margin-left:auto;font-size:13px'>User: <span id='user-display'></span></span>
+  </div>
+  <h1>Poliklinik Damai Bertam - Clinic Dashboard</h1>
+  <div class='date-display'>20/12/2026</div>
+</div>
+<script>document.getElementById('user-display').textContent=sessionStorage.getItem('username')||'Unknown';</script>
+<div class='content'>
+<div class='stats-grid'>
+  <div class='stat-card'>
+    <div class='stat-value'>5001</div>
+    <div class='stat-label'>Total Patients</div>
+  </div>
+  <div class='stat-card'>
+    <div class='stat-value'>17</div>
+    <div class='stat-label'>Consulted</div>
+  </div>
+  <div class='stat-card'>
+    <div class='stat-value'>RM 2330</div>
+    <div class='stat-label'>Today's Revenue</div>
+  </div>
+  <div class='stat-card revenue-card'>
+    <h3>Revenue Breakdown</h3>
+    <div class='revenue-breakdown'>
+      <div class='revenue-row'>
+        <span class='revenue-name'>Cash</span>
+        <span class='revenue-amount'>RM 0</span>
+      </div>
+      <div class='revenue-row'>
+        <span class='revenue-name'>Panel</span>
+        <span class='revenue-amount'>RM 2330</span>
+      </div>
+    </div>
+  </div>
+</div>
+<h3>Patient Activity</h3>
+<table class='data-table'>
+<tr><th>Patient</th><th>IC</th><th>Age</th><th>Consultation</th><th>Diagnosis</th><th>Medicine</th><th>Amount</th><th>Panel</th></tr>
+<tr>
+<td>LATIFAH HANUM BINTI BETTI@BADRUL HISHAM </td>
+<td>010701031002</td>
+<td>25</td>
+<td>20/12/2026 10:16</td>
+<td>SUPRAPUBIC PAIN, ABD BLOATEDNESS MISSED PERIOD DAY 4        ; BP 125/86 HR 78 SPO2 99 PA SNT NO MASS PALPABLE UPT NEG     ; UFEME LEU NIT -VE US- GB NO STONE BL KIDNEYS NO STONE       ; ET THICK 0.8CM, NO FREE FLUID TO RPT UPT IF STILL NO MENSES </td>
+<td>TCA2 (1), UFEME2 (1), UPT (1), URISODA (10), US (1)</td>
+<td>RM 0</td>
+<td>CASH</td>
+</tr>
+<tr>
+<td>MOHAMMAD CHAIRIL ADZHA BIN SHUAIB       </td>
+<td>000315070231</td>
+<td>26</td>
+<td>20/12/2026 10:17</td>
+<td> - </td>
+<td>TCA2 (5.7)</td>
+<td>RM 80</td>
+<td>MCARE</td>
+</tr>
+<tr>
+<td>HUDZAIFAH BIN MOHAMED KARBUL            </td>
+<td>920225075479</td>
+<td>34</td>
+<td>20/12/2026 10:25</td>
+<td> - </td>
+<td>MULTIVIT (1), TCA2 (1), XIGDUO10/1 (30)</td>
+<td>RM 158</td>
+<td>AIA  </td>
+</tr>
+<tr>
+<td>NURUL NAJWA BINTI ZAINOL ABIDIN         </td>
+<td>930612025374</td>
+<td>33</td>
+<td>20/12/2026 10:31</td>
+<td> - </td>
+<td>MOUNJARO10 (1)</td>
+<td>RM 300</td>
+<td>AIA  </td>
+</tr>
+<tr>
+<td>MALEK FAISAL BIN HAJI IBRAHIM           </td>
+<td>720101025983</td>
+<td>54</td>
+<td>20/12/2026 10:34</td>
+<td> - </td>
+<td>MOUNJARO10 (1)</td>
+<td>RM 200</td>
+<td>AIA  </td>
+</tr>
+<tr>
+<td>FAIZAH BINTI ABD WAHAB                  </td>
+<td>920227025686</td>
+<td>34</td>
+<td>20/12/2026 10:40</td>
+<td> - </td>
+<td>MOUNJARO10 (1)</td>
+<td>RM 200</td>
+<td>AIA  </td>
+</tr>
+<tr>
+<td>NUR SYAMIRA BINTI ROSELAN               </td>
+<td>930923025136</td>
+<td>33</td>
+<td>20/12/2026 10:40</td>
+<td> - </td>
+<td>MOUNJARO10 (1)</td>
+<td>RM 208</td>
+<td>AIA  </td>
+</tr>
+<tr>
+<td>MOHAMMAD KHAIRIL IZWAN BIN MHD SANI     </td>
+<td>901203025047</td>
+<td>36</td>
+<td>20/12/2026 10:41</td>
+<td> - </td>
+<td>ROSUVAS 20 (30), TCA2 (1)</td>
+<td>RM 95</td>
+<td>MCARE</td>
+</tr>
+<tr>
+<td>SYUKRAN BIN MOKHTAR                     </td>
+<td>770608086609</td>
+<td>49</td>
+<td>20/12/2026 10:44</td>
+<td> - </td>
+<td>ROSUVAS 20 (30)</td>
+<td>RM 60</td>
+<td>HELMA</td>
+</tr>
+<tr>
+<td>NORLIYANA BINTI ZULKAFLE                </td>
+<td>890106065644</td>
+<td>37</td>
+<td>20/12/2026 10:49</td>
+<td> - </td>
+<td>MOUNJARO10 (1)</td>
+<td>RM 200</td>
+<td>AIA  </td>
+</tr>
+<tr>
+<td>MUHAMMAD ALIF SHAFIQ BIN AROF           </td>
+<td>870512025623</td>
+<td>39</td>
+<td>20/12/2026 10:50</td>
+<td> - </td>
+<td>MOUNJARO10 (1)</td>
+<td>RM 200</td>
+<td>AIA  </td>
+</tr>
+<tr>
+<td>MUHAMMAD SYAFIQ BIN MD SA'AD            </td>
+<td>951116025175</td>
+<td>31</td>
+<td>20/12/2026 11:02</td>
+<td>114.3>>112.9 LESS EXERCISE TAK SEMAPT- DIET TAKEN BOILED    ; EGG  X10 BIJIK 2X/WEEK                                      </td>
+<td>MOUNJARO10 (1)</td>
+<td>RM 150</td>
+<td>MCARE</td>
+</tr>
+<tr>
+<td>NUR AFIQAH BINTI HASBULLAH              </td>
+<td>960902075326</td>
+<td>30</td>
+<td>20/12/2026 11:03</td>
+<td>89.9>>90KG NO EXERCISE DONE  ENCOURAGE STRICT DIET AND EXERC; ISE AT LESAST 1X/WEEK                                       </td>
+<td>MOUNJARO10 (1)</td>
+<td>RM 200</td>
+<td>AIA  </td>
+</tr>
+<tr>
+<td>NUR FATNIN HANISAH BINTI NAZRI          </td>
+<td>030406070576</td>
+<td>23</td>
+<td>20/12/2026 11:31</td>
+<td>PHYSICALLY ABUSE YEST BY ONE OF HER SIBLINGS- MALE, OLDER   ; REFUSE TO DISCLOSE REASON- ?FINANCIAL OCCURED YEST EVENIGN  ; WAS HIT OVER FACE AND HEAD, STEPPED ON CHEST NO WEAPON      ; INVOLVED. POST EVENT NO LOC/RA/ ENT BLEEDING OE ALERT CONSCI; OUS GCS FULL BL PUPILS EQ REACTIVE NO RACOON EYES, BRUISES  ; OVER FACE AND CHEST, TENDER OVER LOWER JAW, ABLE TO OPEN    ; MOUTH FULLY, NO DENTAL FRACTURE, CHEST TENDER RIGHT UPPER   ; CHEST NO STEP DEFORMITY LUNGS CLEAR EA REFUSE TO DO         ; POLICE REPORT KEEN FOR XRAYS                                </td>
+<td>CELE400 (10), DERMORUB (1), MUCO2 (10), REFER (1), TCA2 (1)</td>
+<td>RM 97</td>
+<td>AIA  </td>
+</tr>
+<tr>
+<td>MOHAMAD AKMAL AZIZI BIN ISHAK           </td>
+<td>900104075677</td>
+<td>36</td>
+<td>20/12/2026 11:49</td>
+<td>136/87 HR78 SPO 99                                          </td>
+<td>BT AG (1)</td>
+<td>RM 48</td>
+<td>MCARE</td>
+</tr>
+<tr>
+<td>MOHD SAIFUL NIZAM BIN MAHADIR           </td>
+<td>880806355213</td>
+<td>38</td>
+<td>20/12/2026 12:07</td>
+<td>ALLERGIC RXN AFTER TAKEN ORPHENADRINE+PCM AND ANOTHER MUSCLE; ARELAXANT- GIVEN LOOSE, TAKEN ON, ?BACLOFEN RASHES OVER BACK; ND UL THROAT NO SWELLING TO STOP CURRENT MEDS               </td>
+<td>DEXA (15), PIRITON-D2 (15), SHINCORT (1), TCA2 (1)</td>
+<td>RM 64</td>
+<td>AIA  </td>
+</tr>
+<tr>
+<td>MOHAMAD FARIZUAN BIN BAHTIR             </td>
+<td>951126075475</td>
+<td>31</td>
+<td>20/12/2026 12:27</td>
+<td>LEFT SIDED HEADACHE BP 122/65 HR 78 SPO2 99 TRIGGER-ALCK OF ; SLEEP TAKING CARE OF SICK CHILD                             </td>
+<td>CELE400 (10), TCA2 (1)</td>
+<td>RM 70</td>
+<td>AIA  </td>
+</tr>
+</table>
+</div>
+<div class='footer'>
+  <p>  | <a href='main.html'>Back to Main Dashboard</a> | <a href='index.html' onclick='sessionStorage.removeItem("auth")'>Logout</a></p>
+</div>
+</body>
+</html>
