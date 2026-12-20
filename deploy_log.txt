@@ -13060,3 +13060,58 @@
 18/12/2026 17:30:37 - Upload complete: 18/18 files
 18/12/2026 17:30:37 - ? Deployed to Server successfully
 18/12/2026 17:30:37 - Step 4: Uploading log file...
+18/12/2026 17:30:41 - ? Log file uploaded to Server
+18/12/2026 17:30:41 - === PROCESS COMPLETED SUCCESSFULLY ===
+20/12/2026 12:30:01 - === AUTO DASHBOARD GENERATION STARTED ===
+20/12/2026 12:30:01 - Timestamp: 20/12/2026 12:30:01
+20/12/2026 12:30:01 - Step 1: Generating last 7 days of dashboards...
+20/12/2026 12:30:01 - Regenerating last 7 days of dashboards...
+20/12/2026 12:30:02 - Generated: dashboard_20261214.html
+20/12/2026 12:30:02 - Generated: dashboard_20261215.html
+20/12/2026 12:30:03 - Generated: dashboard_20261216.html
+20/12/2026 12:30:03 - Generated: dashboard_20261217.html
+20/12/2026 12:30:04 - Generated: dashboard_20261218.html
+20/12/2026 12:30:04 - No patient activity records found for date: 19/12/2026
+20/12/2026 12:30:04 - Generated: dashboard_20261219.html
+20/12/2026 12:30:05 - Generated: dashboard_20261220.html
+20/12/2026 12:30:05 - ? Regenerated 7 days of dashboards
+20/12/2026 12:30:05 - ? Dashboards generated successfully (includes yesterday for data updates)
+20/12/2026 12:30:05 - Step 1b: Regenerating main.html with date list...
+20/12/2026 12:30:05 - GenerateMainIndex: Searching for dashboard files 
+20/12/2026 12:30:05 - GenerateMainIndex: Found 17 files
+20/12/2026 12:30:05 - Generated main.html with 17 dates
+20/12/2026 12:30:05 - ? main.html regenerated with latest dates (DESCENDING order)
+20/12/2026 12:30:05 - Step 1c: Generating login page as index.html...
+20/12/2026 12:30:05 - Generated index.html (login page)
+20/12/2026 12:30:05 - ? Login page generated as index.html
+20/12/2026 12:30:05 - Step 1d: Exporting users to JSON...
+20/12/2026 12:30:05 - Exported 2 users to users.json
+20/12/2026 12:30:05 - Generated users.json
+20/12/2026 12:30:05 - ? users.json exported
+20/12/2026 12:30:05 - Step 2: Cleaning up old dashboard files...
+20/12/2026 12:30:05 - Deleted old dashboard: DASHBOARD_20261204.HTML
+20/12/2026 12:30:05 - Deleted old dashboard: DASHBOARD_20261205.HTML
+20/12/2026 12:30:05 - ? Cleaned up 2 old files
+20/12/2026 12:30:05 - Step 3: Deploying to Server...
+20/12/2026 12:30:05 - Found 17 files to upload
+20/12/2026 12:30:07 - Uploaded: dashboard_20261206.html
+20/12/2026 12:30:09 - Uploaded: dashboard_20261207.html
+20/12/2026 12:30:11 - Uploaded: dashboard_20261208.html
+20/12/2026 12:30:12 - Uploaded: dashboard_20261209.html
+20/12/2026 12:30:14 - Uploaded: dashboard_20261210.html
+20/12/2026 12:30:16 - Uploaded: dashboard_20261211.html
+20/12/2026 12:30:17 - Uploaded: dashboard_20261212.html
+20/12/2026 12:30:19 - Uploaded: dashboard_20261213.html
+20/12/2026 12:30:20 - Uploaded: dashboard_20261214.html
+20/12/2026 12:30:22 - Uploaded: dashboard_20261215.html
+20/12/2026 12:30:24 - Uploaded: dashboard_20261216.html
+20/12/2026 12:30:25 - Uploaded: dashboard_20261217.html
+20/12/2026 12:30:26 - Uploaded: dashboard_20261218.html
+20/12/2026 12:30:28 - Uploaded: dashboard_20261219.html
+20/12/2026 12:30:29 - Uploaded: dashboard_20261220.html
+20/12/2026 12:30:31 - Uploaded: index.html
+20/12/2026 12:30:32 - Uploaded: main.html
+20/12/2026 12:30:33 - Uploaded: users.json
+20/12/2026 12:30:33 - Upload complete: 18/18 files
+20/12/2026 12:30:33 - ? Deployed to Server successfully
+20/12/2026 12:30:33 - Step 4: Uploading log file...
